@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SHAFAT'S SHOP</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            SHAFAT'S <span>SHOP</span>
+        </div>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+            >
+            <button onclick="searchProducts()">🔍</button>
+        </div>
+
+        <div class="cart">
+            🛒 Cart <span id="cartCount">0</span>
+        </div>
+
+    </header>
+
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <a href="#">Home</a>
+        <a href="#">Categories</a>
+        <a href="#">Flash Sale</a>
+        <a href="#">Products</a>
+        <a href="#">Contact</a>
+
+    </nav>
+
+
+    <!-- Hero -->
+    <section class="hero">
+
+        <div>
+            <h1>Welcome to SHAFAT'S SHOP</h1>
+
+            <p>
+                Best products at the best prices
+            </p>
+
+            <button class="shop-btn">
+                Shop Now
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- Categories -->
+    <section class="container">
+
+        <h2>Categories</h2>
+
+        <div class="categories">
+
+            <div class="category">📱 Electronics</div>
+
+            <div class="category">👕 Fashion</div>
+
+            <div class="category">👟 Shoes</div>
+
+            <div class="category">💄 Beauty</div>
+
+            <div class="category">🏠 Home</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Products -->
+    <section class="container">
+
+        <div class="section-title">
+
+            <h2>Popular Products</h2>
+
+        </div>
+
+
+        <div class="products" id="productContainer">
+
+            <!-- Product 1 -->
+            <div class="product-card">
+
+                <img
+                    src="https://via.placeholder.com/300x250"
+                    alt="Smart Watch"
+                >
+
+                <h3>Smart Watch</h3>
+
+                <p class="price">৳ 1,999</p>
+
+                <div class="buttons">
+
+                    <button
+                        class="order-btn"
+                        onclick="orderNow('Smart Watch', 1999)"
+                    >
+                        Order Now
+                    </button>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart()"
+                    >
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="product-card">
+
+                <img
+                    src="https://via.placeholder.com/300x250"
+                    alt="Headphone"
+                >
+
+                <h3>Wireless Headphone</h3>
+
+                <p class="price">৳ 1,499</p>
+
+                <div class="buttons">
+
+                    <button
+                        class="order-btn"
+                        onclick="orderNow('Wireless Headphone', 1499)"
+                    >
+                        Order Now
+                    </button>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart()"
+                    >
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="product-card">
+
+                <img
+                    src="https://via.placeholder.com/300x250"
+                    alt="Shoes"
+                >
+
+                <h3>Running Shoes</h3>
+
+                <p class="price">৳ 2,499</p>
+
+                <div class="buttons">
+
+                    <button
+                        class="order-btn"
+                        onclick="orderNow('Running Shoes', 2499)"
+                    >
+                        Order Now
+                    </button>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart()"
+                    >
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>SHAFAT'S SHOP</h3>
+
+        <p>© 2026 SHAFAT'S SHOP. All rights reserved.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
